@@ -1,0 +1,187 @@
+# Keyword Index: arg_matcher.rs
+
+## Keywords (36 total)
+
+### AllocValue
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### ArgMatcher
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### ArgMatcherCardinality
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### ArgType
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### AtLeastOne
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### Canonical
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### Error
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### NoSerialize
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### OpaqueNonFile
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### PartialEq
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### PositiveInteger
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### ProvidesStaticType
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### ReadableFile
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### ReadableFiles
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### ReadableFilesOrCwd
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### SedCommand
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### Some
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### StarlarkStr
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### StarlarkValue
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### UnpackValue
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### UnverifiedVarargs
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### ValueLike
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### WriteableFile
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### ZeroOrMore
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### alloc_simple
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### alloc_value
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### arg_type
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### as_str
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### derive_more
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### downcast_ref
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### is_exact
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### needless_lifetimes
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### of
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### starlark_value
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### to_string
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+### unpack_value_impl
+
+- **Context**: `No context available`
+- **File**: [codex-rs/execpolicy/src/arg_matcher.rs](./arg_matcher.rs_docs.md)
+
+
+---
+*Generated by World's Best Repo Book Generator v1.0.0*

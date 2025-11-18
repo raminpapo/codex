@@ -1,0 +1,177 @@
+# Keyword Index: ghost_snapshot.rs
+
+## Keywords (34 total)
+
+### CancellationToken
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### CreateGhostCommitOptions
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### GhostSnapshot
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### GhostSnapshotTask
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### GitToolingError
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### ResponseItem
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### SessionTask
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### SessionTaskContext
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### TaskKind
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### TurnContext
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### UserInput
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### as_str
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### async_trait
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### cancellation_token
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### cancelled
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### codex_git
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### codex_protocol
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### codex_utils_readiness
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### create_ghost_commit
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### ctx_for_task
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### ghost_commit
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### mark_ready
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### message
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### notify_background_event
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### options
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### record_conversation_items
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### repo_path
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### spawn_blocking
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### sub_id
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### to_string
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### token
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### tokio_util
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### tool_call_gate
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+### user_input
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/ghost_snapshot.rs](./ghost_snapshot.rs_docs.md)
+
+
+---
+*Generated by World's Best Repo Book Generator v1.0.0*

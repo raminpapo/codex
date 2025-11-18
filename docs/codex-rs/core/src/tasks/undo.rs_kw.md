@@ -1,0 +1,207 @@
+# Keyword Index: undo.rs
+
+## Keywords (40 total)
+
+### CancellationToken
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### EventMsg
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### GhostSnapshot
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### ResponseItem
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### SessionTask
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### SessionTaskContext
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### Some
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### TaskKind
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### TurnContext
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### UndoCompleted
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### UndoCompletedEvent
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### UndoStarted
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### UndoStartedEvent
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### UndoTask
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### UserInput
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### as_ref
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### async_trait
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### cancellation_token
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### clone_history
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### clone_session
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### codex_git
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### codex_protocol
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### commit_id
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### find_map
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### get_history
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### ghost_commit
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### is_cancelled
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### message
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### mut
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### replace_history
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### repo_path
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### restore_ghost_commit
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### restore_result
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### send_event
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### sess
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### short_id
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### spawn_blocking
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### to_string
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### tokio_util
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+### user_input
+
+- **Context**: `No context available`
+- **File**: [codex-rs/core/src/tasks/undo.rs](./undo.rs_docs.md)
+
+
+---
+*Generated by World's Best Repo Book Generator v1.0.0*

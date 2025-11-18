@@ -1,0 +1,197 @@
+# Keyword Index: model.rs
+
+## Keywords (38 total)
+
+### CommandOutput
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### ExecCall
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### ExecCell
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### ExecCommandSource
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### ListFiles
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### ParsedCommand
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### Some
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### UnifiedExecInteraction
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### UserShell
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### active_start_time
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### aggregated_output
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### and_then
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### call
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### call_id
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### codex_core
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### codex_protocol
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### complete_call
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### elapsed
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### exit_code
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### formatted_output
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### from_millis
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### interaction_input
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### is_active
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### is_empty
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### is_exploring_call
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### is_exploring_cell
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### is_none
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### is_some
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### is_unified_exec_interaction
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### is_user_shell_command
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### iter_calls
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### iter_mut
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### mark_failed
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### parse_command
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### should_flush
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### start_time
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### unwrap_or_else
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+### with_added_call
+
+- **Context**: `No context available`
+- **File**: [codex-rs/tui/src/exec_cell/model.rs](./model.rs_docs.md)
+
+
+---
+*Generated by World's Best Repo Book Generator v1.0.0*

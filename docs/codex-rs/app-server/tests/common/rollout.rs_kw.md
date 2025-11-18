@@ -1,0 +1,187 @@
+# Keyword Index: rollout.rs
+
+## Keywords (36 total)
+
+### ConversationId
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### DD
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### JSON
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### JSONL
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### MM
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### PathBuf
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### SessionMeta
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### SessionSource
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### UUID
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### YYYY
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### cli_version
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### codex_home
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### codex_protocol
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### conversation_id
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### create_dir_all
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### create_fake_rollout
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### day
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### dir
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### event_msg
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### file_path
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### filename_ts
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### from_string
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### input_text
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### lines
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### model_provider
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### month
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### payload
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### response_item
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### serde_json
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### session_meta
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### to_string
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### to_value
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### user_message
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### uuid
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### uuid_str
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+### year
+
+- **Context**: `No context available`
+- **File**: [codex-rs/app-server/tests/common/rollout.rs](./rollout.rs_docs.md)
+
+
+---
+*Generated by World's Best Repo Book Generator v1.0.0*
